@@ -1,3 +1,7 @@
+## 1.0.3
+
+- Configure app group ID for iOS screen sharing functionality.
+
 ## 1.0.2
 
 - Enable Android `viewBinding` and bundle the required dependency so captions,

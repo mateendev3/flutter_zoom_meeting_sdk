@@ -134,6 +134,9 @@ public class FlutterZoomMeetingSdkPlugin: NSObject, FlutterPlugin, MobileRTCAuth
         
         NSLog("[ZoomSDK] Found MobileRTCResources.bundle at: \(bundlePath)")
         initContext.bundleResPath = bundlePath
+
+        // Set the app group id for the shared container
+        initContext.appGroupId = "group.dev.mateenmehmood.flutterZoomMeetingSdkExample2"
         
         // Initialize the SDK
         NSLog("[ZoomSDK] Calling MobileRTC.initialize()...")
